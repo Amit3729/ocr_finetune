@@ -1,0 +1,32 @@
+{
+  "name": "baseline-printed",
+  "model_dir": "stock",
+  "ms_per_word": 98.9,
+  "batch_size": 8,
+  "all": {
+    "n": 2000,
+    "cer": 0.0344,
+    "wer": 0.1569,
+    "exact": 0.827
+  },
+  "groups": {
+    "kind=printed": {
+      "n": 2000,
+      "cer": 0.0344,
+      "wer": 0.1569,
+      "exact": 0.827
+    },
+    "source=file": {
+      "n": 2000,
+      "cer": 0.0344,
+      "wer": 0.1569,
+      "exact": 0.827
+    }
+  },
+  "stability": {
+    "25%": 0.0313,
+    "50%": 0.0353,
+    "75%": 0.0345,
+    "100%": 0.0344
+  }
+}

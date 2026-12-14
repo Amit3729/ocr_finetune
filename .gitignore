@@ -221,3 +221,25 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+md_files
+
+# ---- ocr_finetune: keep code, configs and results; keep data and big files out ----
+# PaddleOCR training code: unmodified clone of github.com/PaddlePaddle/PaddleOCR at v3.3.2
+/PaddleOCR/
+# Page photos and word crops (may hold personal data; ~3.4 GB)
+/train/
+/test/
+/rec_data/
+# Model weights and training output (large; regenerate or store elsewhere)
+/models/
+/output/
+*.pdparams
+*.pdopt
+*.pdstates
+# Third-party downloads
+/fonts/
+/external/
+# Local / OS
+.DS_Store
+.claude/
+/logs/

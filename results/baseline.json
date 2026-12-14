@@ -1,0 +1,75 @@
+{
+  "name": "baseline",
+  "model_dir": "stock",
+  "ms_per_word": 92.4,
+  "batch_size": 8,
+  "seen_split": {
+    "train_files": [
+      "rec_data/train/labels.tsv",
+      "rec_data/printed_train.txt"
+    ],
+    "distinct_train_words": 16436
+  },
+  "all": {
+    "n": 1079,
+    "cer": 0.523,
+    "wer": 0.8798,
+    "exact": 0.1409
+  },
+  "groups": {
+    "kind=font": {
+      "n": 7,
+      "cer": 0.027,
+      "wer": 0.1429,
+      "exact": 0.8571
+    },
+    "kind=handwritten": {
+      "n": 1072,
+      "cer": 0.5263,
+      "wer": 0.8846,
+      "exact": 0.1362
+    },
+    "source=accepted": {
+      "n": 428,
+      "cer": 0.4428,
+      "wer": 0.7302,
+      "exact": 0.285
+    },
+    "source=blind": {
+      "n": 207,
+      "cer": 0.5105,
+      "wer": 0.9043,
+      "exact": 0.1208
+    },
+    "source=draft-assisted": {
+      "n": 872,
+      "cer": 0.526,
+      "wer": 0.874,
+      "exact": 0.1456
+    },
+    "source=edited": {
+      "n": 444,
+      "cer": 0.6036,
+      "wer": 1.0111,
+      "exact": 0.0113
+    },
+    "words=seen-in-train": {
+      "n": 697,
+      "cer": 0.5589,
+      "wer": 0.8739,
+      "exact": 0.1392
+    },
+    "words=unseen-in-train": {
+      "n": 382,
+      "cer": 0.4782,
+      "wer": 0.8903,
+      "exact": 0.144
+    }
+  },
+  "stability": {
+    "25%": 0.5163,
+    "50%": 0.5193,
+    "75%": 0.5223,
+    "100%": 0.523
+  }
+}
